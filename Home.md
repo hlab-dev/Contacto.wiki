@@ -1,6 +1,7 @@
 Welcome to the Contacto wiki!
 
-This project was an assessment I did in very little time for a Company that interviewed me.
+This is a very simple basic project which was an assessment I did with very little time available for a Company that interviewed me.
+The code base in this project was written to illustrate various types syntax and logic and handling of form based controls. This is not an example intended for production development purposes etc.    
 
 ## Just a few quick notes:
 * After importing the database script situated in the solution; Change the setting "DBDefaultConn" to point to the new imported database under the app properties settings.
