@@ -15,7 +15,7 @@ Main Menu
 ![](https://github.com/hlab-dev/Contacto/blob/master/MainMenu.jpg)
 
 Customers 
-https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen.jpg
+![](https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen.jpg)
 
 Customer Contacts
 ![](https://github.com/hlab-dev/Contacto/blob/master/CustomerContactManager.jpg)
