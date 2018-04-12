@@ -21,7 +21,7 @@ Customers - Browsing
 Customers - Editing 
 ![](https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen.jpg)
 
-Customer Contacts
+Customer Contacts - Editing
 ![](https://github.com/hlab-dev/Contacto/blob/master/CustomerContactManager.jpg)
 
 
