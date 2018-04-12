@@ -14,7 +14,10 @@ Login Screen
 Main Menu
 ![](https://github.com/hlab-dev/Contacto/blob/master/MainMenu.jpg)
 
-Customers 
+Customers - Browsing
+![](https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen_Browsing.jpg)
+
+Customers - Editing 
 ![](https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen.jpg)
 
 Customer Contacts
