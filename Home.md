@@ -8,6 +8,18 @@ This project was an assessment I did in very little time for a Company that inte
 
 # Some screen shots of the Contacto - Contact Manager Application
 
+Login Screen
+![](https://github.com/hlab-dev/Contacto/blob/master/LoginScreen.jpg)
+
+Main Menu
+![](https://github.com/hlab-dev/Contacto/blob/master/MainMenu.jpg)
+
+Customers 
+https://github.com/hlab-dev/Contacto/blob/master/CustomersMainScreen.jpg
+
+Customer Contacts
+![](https://github.com/hlab-dev/Contacto/blob/master/CustomerContactManager.jpg)
+
 
 
 
